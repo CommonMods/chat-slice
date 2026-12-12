@@ -4,7 +4,7 @@ license="MIT"
 issueTrackerURL="https://github.com/CommonMods/chat-slice/issues"
 
 [[mods]]
-logoFile="assets/chat_slice/icon.png"
+${iconKey}="assets/chat_slice/icon.png"
 modId="${modId}"
 version="${modVersion}"
 displayName="${modName}"
