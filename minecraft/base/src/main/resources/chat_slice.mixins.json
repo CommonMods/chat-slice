@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.commonmods.chatslice.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ChatAccess",
+    "ChatCapacityMixin",
+    "ChatScreenMixin",
+    "ChatRenderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

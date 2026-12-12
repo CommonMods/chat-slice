@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "Buscar no chat",
+  "chat_slice.save": "Salvar chat",
+  "chat_slice.delete": "Excluir arquivo",
+  "chat_slice.confirm": "Excluir?",
+  "chat_slice.saved": "Chat salvo",
+  "chat_slice.deleted": "Arquivo excluído",
+  "chat_slice.missing": "Nenhum chat salvo",
+  "chat_slice.failed": "Não foi possível atualizar o arquivo do chat"
+}

@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "채팅 검색",
+  "chat_slice.save": "채팅 저장",
+  "chat_slice.delete": "파일 삭제",
+  "chat_slice.confirm": "삭제할까요?",
+  "chat_slice.saved": "채팅을 저장했습니다",
+  "chat_slice.deleted": "파일을 삭제했습니다",
+  "chat_slice.missing": "저장된 채팅이 없습니다",
+  "chat_slice.failed": "채팅 파일을 업데이트할 수 없습니다"
+}
