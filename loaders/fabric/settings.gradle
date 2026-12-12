@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+rootProject.name = 'chat-slice'
+
+if ((providers.gradleProperty('mc').orNull ?: '').startsWith('26.')) {
+    rootProject.buildFileName = 'modern.gradle'
+}

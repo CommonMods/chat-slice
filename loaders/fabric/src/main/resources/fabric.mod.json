@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "chat_slice",
+  "version": "${modVersion}",
+  "name": "Chat Slice",
+  "description": "Select, copy and search text in Minecraft chat.",
+  "authors": [
+    "CommonMods"
+  ],
+  "contact": {
+    "sources": "https://github.com/CommonMods/chat-slice",
+    "issues": "https://github.com/CommonMods/chat-slice/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "chat_slice.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "=${mc}",
+    "java": ">=${jdk}",
+    "fabric-api": "*"
+  },
+  "icon": "assets/chat_slice/icon.png"
+}
