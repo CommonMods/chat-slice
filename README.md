@@ -6,7 +6,9 @@ Select and copy part of a Minecraft chat message without copying the entire line
 
 [日本語](docs/ja.md) · [Português do Brasil](docs/pt-BR.md) · [Deutsch](docs/de.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [简体中文](docs/zh-CN.md) · [한국어](docs/ko.md) · [Русский](docs/ru.md) · [Tiếng Việt](docs/vi.md)
 
-![Chat Slice in use](docs/preview.png)
+![Searching Minecraft chat and selecting just the coordinates](docs/demo.gif)
+
+[View a still screenshot](docs/preview.png)
 
 ## Keyboard and mouse
 
