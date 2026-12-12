@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "Tìm trong trò chuyện",
+  "chat_slice.save": "Lưu tin nhắn",
+  "chat_slice.delete": "Xóa tệp",
+  "chat_slice.confirm": "Xóa tệp?",
+  "chat_slice.saved": "Đã lưu tin nhắn",
+  "chat_slice.deleted": "Đã xóa tệp",
+  "chat_slice.missing": "Chưa có tin nhắn nào được lưu",
+  "chat_slice.failed": "Không thể cập nhật tệp trò chuyện"
+}

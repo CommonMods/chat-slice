@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "チャットを検索",
+  "chat_slice.save": "履歴を保存",
+  "chat_slice.delete": "ファイル削除",
+  "chat_slice.confirm": "削除する？",
+  "chat_slice.saved": "履歴を保存しました",
+  "chat_slice.deleted": "ファイルを削除しました",
+  "chat_slice.missing": "保存された履歴はありません",
+  "chat_slice.failed": "履歴ファイルを更新できませんでした"
+}

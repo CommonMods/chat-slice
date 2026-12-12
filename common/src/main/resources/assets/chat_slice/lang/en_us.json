@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "Search chat",
+  "chat_slice.save": "Save chat",
+  "chat_slice.delete": "Delete file",
+  "chat_slice.confirm": "Delete?",
+  "chat_slice.saved": "Chat saved",
+  "chat_slice.deleted": "File deleted",
+  "chat_slice.missing": "No saved chat",
+  "chat_slice.failed": "Couldn’t update the chat file"
+}

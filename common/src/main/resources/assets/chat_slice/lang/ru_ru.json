@@ -1,0 +1,10 @@
+{
+  "chat_slice.find": "Поиск в чате",
+  "chat_slice.save": "Сохранить чат",
+  "chat_slice.delete": "Удалить файл",
+  "chat_slice.confirm": "Удалить?",
+  "chat_slice.saved": "Чат сохранён",
+  "chat_slice.deleted": "Файл удалён",
+  "chat_slice.missing": "Нет сохранённого чата",
+  "chat_slice.failed": "Не удалось обновить файл чата"
+}
