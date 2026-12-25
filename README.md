@@ -32,7 +32,7 @@ Use Command instead of Ctrl on macOS. A click without dragging still follows a n
 | 1.20.1 | Fabric, Forge |
 | 1.21.1, 1.21.11 | Fabric, NeoForge |
 | 26.1.2, 26.2, 26.3 | Fabric, NeoForge |
-| 26.4 | Fabric, NeoForge (beta loader) |
+| 26.4, 26.4.1 | Fabric, NeoForge (beta loader) |
 
 These are development builds. No public release is available yet. A green build confirms compilation and packaging. Check [the test notes](docs/testing.md) before trying a development JAR.
 
